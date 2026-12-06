@@ -18,3 +18,7 @@ SRT port: __PORT_SRT__
 ---
 
 Your config file: `__INSTALL_DIR__/mediamtx.yml`
+
+---
+
+You can customize the web page shown at the root of your MediaMTX installation by editing the `__INSTALL_DIR__/index.html` file with HTML.
