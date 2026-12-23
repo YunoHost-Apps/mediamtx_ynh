@@ -7,7 +7,7 @@ name = "MediaMTX"
 description.en = "Media router that routes media streams from one end to the other"
 description.fr = "Routeur multimédia qui transfère des flux d'un point à un autre"
 
-version = "1.22.0~ynh2"
+version = "1.23.0~ynh1"
 
 maintainers = [ "OniriCorpe" ]
 
@@ -45,12 +45,12 @@ ram.runtime = "500M"
 
     [resources.sources]
     [resources.sources.main]
-    amd64.url = "https://github.com/bluenviron/mediamtx/releases/download/v1.22.0/mediamtx_v1.22.0_linux_amd64.tar.gz"
-    amd64.sha256 = "48a22c9e14fce39f7f4fe8082c4a6a02b3e323e245335e30d14bda0a96ed8174"
-    arm64.url = "https://github.com/bluenviron/mediamtx/releases/download/v1.22.0/mediamtx_v1.22.0_linux_arm64.tar.gz"
-    arm64.sha256 = "3de0883559baaaecbe7054eda57821c5ebb4ed2e55eb938645a82d2b91c8f6ae"
-    armhf.url = "https://github.com/bluenviron/mediamtx/releases/download/v1.22.0/mediamtx_v1.22.0_linux_armv7.tar.gz"
-    armhf.sha256 = "94867be4ad86d7304d7827cfdee7290dcd07638c2d7d61cda12bc3edbca01e41"
+    amd64.url = "https://github.com/bluenviron/mediamtx/releases/download/v1.23.0/mediamtx_v1.23.0_linux_amd64.tar.gz"
+    amd64.sha256 = "cd82c51ba450f2a495a54e3a2780c63cfe06fc2686ef453171b71759f1c30bbc"
+    arm64.url = "https://github.com/bluenviron/mediamtx/releases/download/v1.23.0/mediamtx_v1.23.0_linux_arm64.tar.gz"
+    arm64.sha256 = "012019f4a4b63f3b6a0fded157ec849b0731e16a650e074ce0111f6769dbb8ef"
+    armhf.url = "https://github.com/bluenviron/mediamtx/releases/download/v1.23.0/mediamtx_v1.23.0_linux_armv7.tar.gz"
+    armhf.sha256 = "99cae568e3ea2002e3d08b46d0bba3a055007643ad32eab8d91e4d1c697b4e2b"
     in_subdir = false
 
     autoupdate.strategy = "latest_github_release"
